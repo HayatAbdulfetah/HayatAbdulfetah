@@ -8,12 +8,13 @@
 
 ## 💫 About Me
 
-I'm a fourth-year Software Engineering student interested in building web applications and exploring both frontend and backend development. I enjoy solving problems, bringing ideas to life through code, and learning new technologies by working on real-world projects.
+I'm a fourth-year Software Engineering student with an interest in full-stack development. I enjoy building practical web applications, solving problems, and exploring technologies through hands-on projects.
 
-- 🌱 Continuously improving my full-stack development skills.
-- 💻 Building responsive and user-friendly web applications.
-- 🧠 Strengthening my problem-solving skills through Data Structures and Algorithms.
-- 🚀 Open to collaboration, learning opportunities, and software engineering internships.
+- 💻 Building web applications using modern frontend and backend technologies.
+- 🧠 Practicing Data Structures and Algorithms to improve my problem-solving skills.
+- 🚀 Experienced in collaborating on team projects and developing real-world applications.
+- 🌱 Always learning and exploring new technologies.
+- 🤝 Open to collaboration and software engineering opportunities.
 
 ## 🛠️ Tech Stack
 
