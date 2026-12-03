@@ -18,21 +18,6 @@ I'm a fourth-year Software Engineering student focused on full-stack web develop
 
 🤝 Open to collaboration and software engineering opportunities.
 
-💼 Experience
-
-Frontend Developer Intern | A2SV (Africa to Silicon Valley)
-
-July 2026 – September 2026
-
-Contributed to the development of Afya, a healthcare platform focused on patient-owned health data.
-
-Worked on responsive landing pages and user interface components.
-
-Implemented UI improvements, animations, and interactive elements.
-
-Collaborated with team members using Git and GitHub.
-
-Technologies: React, Next.js, TypeScript, Tailwind CSS
 
 🛠️ Tech Stack
 
@@ -48,45 +33,6 @@ Tools
 
 <p>   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" alt="Development Tools" /> </p>
 
-🚀 Featured Projects
-
-1. Bootcamp Management System
-
-A team-based project developed during the ASTUMSJ Summer Bootcamp to manage bootcamp-related activities.
-
-🏆 Our team achieved 2nd Place in the bootcamp competition.
-
-2. E-Commerce Web Application
-
-A full-stack e-commerce application featuring authentication, product management, shopping cart, AI assistance, and an admin dashboard.
-
-Technologies: React, TypeScript, Node.js, Express, MongoDB
-
-Live Demo
-
-3. Pennywise – Personal Finance Management
-
-A personal finance management application designed to help users track transactions, manage budgets, and monitor savings.
-
-Technologies: Next.js, React, TypeScript, Tailwind CSS
-
-Status: In Development
-
-4. Kawaii Todo List
-
-A simple and interactive task management application with a cute design and local storage functionality.
-
-Technologies: HTML, CSS, JavaScript
-
-Live Demo
-
-Source Code
-
-🏅 Activities & Recognition
-
-🥈 Second Place – ASTUMSJ Summer Bootcamp.
-
-🏅 Participant – Digital Bridge Accessibility Hackathon 2026.
 
 📊 GitHub Stats
 
